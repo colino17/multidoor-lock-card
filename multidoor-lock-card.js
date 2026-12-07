@@ -155,14 +155,14 @@ class DoorLockCard extends HTMLElement {
   }
 }
 
-if (!customElements.get('door-lock-card')) customElements.define('door-lock-card', DoorLockCard);
+if (!customElements.get('multidoor-lock-card')) customElements.define('multidoor-lock-card', DoorLockCard);
 
 window.customCards = window.customCards || [];
 window.customCards.push({
-  type: 'door-lock-card',
-  name: 'Door Lock Card',
+  type: 'multidoor-lock-card',
+  name: 'Multidoor Lock Card',
   description: 'Lock and door-sensor status for one or more doors in a single card.',
   preview: true,
 });
 
-console.info(`%c DOOR-LOCK-CARD %c ${CARD_VERSION}`, 'color:white;background:blue;font-weight:700', 'color:blue;background:white;font-weight:700');
+console.info(`%c multidoor-lock-card %c ${CARD_VERSION}`, 'color:white;background:blue;font-weight:700', 'color:blue;background:white;font-weight:700');
